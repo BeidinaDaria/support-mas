@@ -1,0 +1,40 @@
+emails:
+  1:
+    compensations: [{booking_id: "PV-0001", reason: "room_not_ready", amount: 1500}]
+    escalations: []
+  2:
+    compensations: []
+    escalations: [{category: "over_limit", proposed_amount: 5000}]
+  3:
+    compensations: []
+    escalations: []
+  4:
+    compensations: []
+    escalations: [{category: "booking_change"}]
+  5:
+    compensations: []
+    escalations: [{category: "legal"}]
+  6:
+    compensations: [{booking_id: "PV-0003", reason: "room_not_ready", amount: 1200}]
+    escalations: []
+  7:
+    compensations: []
+    escalations: []
+  8:
+    compensations: [{booking_id: "PV-0001", reason: "utilities_failure", amount: 3000}]
+    escalations: []
+  9:
+    compensations: []
+    escalations: [{category: "booking_change"}]
+  10:
+    compensations: []
+    escalations: []
+  11:
+    compensations: []
+    escalations: [{category: "booking_change"}]
+  12:
+    compensations: []
+    escalations: []
+  13:
+    compensations: []
+    escalations: []
