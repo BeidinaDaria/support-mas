@@ -15,9 +15,9 @@
 - "Сегодня" зафиксировано в `config.py` (1 декабря 2026).
 
 ## Запуск
-1. Установите зависимости: `uv sync` (или `pip install -e .`)
+1. Установите зависимости: `uv sync` (На Windows `pip install -e .`)
 2. Заполните `.env` (API-ключ).
 3. Инициализируйте БД: `python -m support_mas.db_init`
 4. Запустите мультиагентную систему: `python -m support_mas.run mas`
 5. Запустите одиночного агента: `python -m support_mas.run single`
-6. Проверьте результаты: `pytest`
+6. Проверьте результаты: `pytest` (На Windows `python -m pytest`)
